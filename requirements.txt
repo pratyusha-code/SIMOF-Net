@@ -1,0 +1,14 @@
+numpy
+pandas
+scipy
+scikit-learn
+joblib
+torch
+torchvision
+matplotlib
+tqdm
+pyyaml
+Pillow
+opencv-python
+h5py
+wandb

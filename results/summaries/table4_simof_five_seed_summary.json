@@ -1,0 +1,51 @@
+{
+  "protocol": "Session-B seven-class 5-fold held-out-subject evaluation; five seeds",
+  "calibration": "unlabeled same-subject Session-A mean descriptor prototype",
+  "fisherface_status": "not available in transferred data; egocentric and all are NO_FISHER configurations",
+  "configurations": {
+    "wearable": {
+      "modalities": ["ecg", "eda", "rr_as_rsp"],
+      "baseline_accuracy_mean": 0.18532818532818535,
+      "baseline_accuracy_sample_std": 0.018314349383214558,
+      "baseline_macro_f1_mean": 0.16230330499611378,
+      "baseline_macro_f1_sample_std": 0.01486910278047456,
+      "simof_accuracy_mean": 0.19845559845559846,
+      "simof_accuracy_sample_std": 0.014600517684315858,
+      "simof_macro_f1_mean": 0.17590194676599874,
+      "simof_macro_f1_sample_std": 0.023559777130998112,
+      "simof_gain_accuracy_points": 1.3127413127413112,
+      "simof_gain_macro_f1_points": 1.3598641769884956
+    },
+    "egocentric_no_fisher": {
+      "modalities": ["pupils", "intensity", "gaze", "lbptop", "ppg_nose", "imu_right"],
+      "baseline_accuracy_mean": 0.29806949806949806,
+      "baseline_accuracy_sample_std": 0.01202502818717949,
+      "baseline_macro_f1_mean": 0.2794157412039473,
+      "baseline_macro_f1_sample_std": 0.011026076793402468,
+      "simof_accuracy_mean": 0.305019305019305,
+      "simof_accuracy_sample_std": 0.01726693418918757,
+      "simof_macro_f1_mean": 0.2893840596578737,
+      "simof_macro_f1_sample_std": 0.017535704460737482,
+      "simof_gain_accuracy_points": 0.6949806949806958,
+      "simof_gain_macro_f1_points": 0.9968318453926428
+    },
+    "all_no_fisher": {
+      "modalities": ["ecg", "eda", "rr_as_rsp", "pupils", "intensity", "gaze", "lbptop", "ppg_nose", "imu_right"],
+      "baseline_accuracy_mean": 0.29266409266409266,
+      "baseline_accuracy_sample_std": 0.017985814206721407,
+      "baseline_macro_f1_mean": 0.27852031983514547,
+      "baseline_macro_f1_sample_std": 0.020630228025893652,
+      "simof_accuracy_mean": 0.3235521235521236,
+      "simof_accuracy_sample_std": 0.012025028187179494,
+      "simof_macro_f1_mean": 0.3095198609812053,
+      "simof_macro_f1_sample_std": 0.013746153835385322,
+      "simof_gain_accuracy_points": 3.0888030888030937,
+      "simof_gain_macro_f1_points": 3.099954114605985
+    }
+  },
+  "published_table4_discrete_emotion_mean_f1": {
+    "classical": {"wearable": 0.24, "egocentric": 0.46, "all": 0.46},
+    "cnn": {"wearable": 0.12, "egocentric": 0.23, "all": 0.22},
+    "wer": {"wearable": 0.13, "egocentric": 0.22, "all": 0.21}
+  }
+}

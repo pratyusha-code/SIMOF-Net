@@ -1,0 +1,24 @@
+{
+  "new_data_root": "/path/to/work_dir/egoemotion_table8_9/raw_data/egoEMOTION",
+  "patched_files": [
+    "README.md",
+    "configs/paths.yaml",
+    "scripts/01_audit_data_layout.py",
+    "scripts/02_build_aligned_cache.py"
+  ],
+  "critical_checks": {
+    "scripts_dir": true,
+    "configs_dir": true,
+    "audit_script": true,
+    "cache_builder": true,
+    "train_script": true,
+    "paths_yaml": true
+  },
+  "stale_old_path_references": [],
+  "files_using_new_data_root": [
+    "README.md",
+    "configs/paths.yaml",
+    "scripts/01_audit_data_layout.py",
+    "scripts/02_build_aligned_cache.py"
+  ]
+}

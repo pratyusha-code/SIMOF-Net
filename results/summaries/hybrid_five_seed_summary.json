@@ -1,0 +1,28 @@
+{
+  "method": "descriptor_mlp",
+  "protocol": "5-fold outer subject-grouped CV with inner subject-grouped epoch selection",
+  "seeds": [7, 21, 42, 84, 123],
+  "per_seed": {
+    "7": {"accuracy": 0.22522522522522523, "macro_f1": 0.21280129354180827},
+    "21": {"accuracy": 0.2852852852852853, "macro_f1": 0.27637473479140806},
+    "42": {"accuracy": 0.3003003003003003, "macro_f1": 0.28125899355054085},
+    "84": {"accuracy": 0.25825825825825827, "macro_f1": 0.24903045451851932},
+    "123": {"accuracy": 0.27927927927927926, "macro_f1": 0.27459794698454004}
+  },
+  "mean": {
+    "accuracy": 0.2696696696696697,
+    "macro_f1": 0.25881268467736335
+  },
+  "sample_std": {
+    "accuracy": 0.029068696793585733,
+    "macro_f1": 0.028610212483719484
+  },
+  "comparison_ml_grouped_cv": {
+    "method": "ExtraTrees early fusion",
+    "accuracy": 0.2724014336917563,
+    "macro_f1": 0.25372804499564716,
+    "dl_minus_ml_accuracy_percentage_points": -0.2731764022086607,
+    "dl_minus_ml_macro_f1_percentage_points": 0.508463968171619
+  },
+  "conclusion": "The locked DL architecture has a small mean macro-F1 gain over the comparable ML grouped-CV baseline, but not the requested 4-5 percentage-point improvement."
+}

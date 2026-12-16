@@ -1,0 +1,29 @@
+{
+  "dataset": "CEAP-360VR",
+  "data_root": "/path/to/work_dir/public_datasets/CEAP_360VR/CEAP-360VR-Dataset/CEAP-360VR",
+  "cache_root": "cache",
+  "output_root": "weights",
+  "wandb_project": "simof-net-external-validation",
+  "outer_folds": 5,
+  "seeds": [7, 21, 42, 84, 123],
+  "sequence_length": 128,
+  "window_seconds": 5.0,
+  "model": {
+    "token_dim": 64,
+    "fusion_layers": 2,
+    "fusion_heads": 4,
+    "dropout": 0.2,
+    "mask_probability": 0.25
+  },
+  "training": {
+    "batch_size": 64,
+    "learning_rate": 0.0007,
+    "weight_decay": 0.002,
+    "maximum_epochs": 140,
+    "patience": 22,
+    "label_smoothing": 0.05,
+    "lambda_mask": 0.2,
+    "lambda_contrastive": 0.1,
+    "lambda_adversarial": 0.05
+  }
+}

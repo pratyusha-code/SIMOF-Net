@@ -1,0 +1,14 @@
+id,method,status,protocol,accuracy,macro_f1,notes
+B1,ExtraTrees visual early fusion,complete,Session A fixed subject-disjoint test,0.3703703704,0.3771520552,strongest fixed-test ML reference
+B2,Descriptor MLP,complete,Session A fixed subject-disjoint test,0.2777777778,0.2505180005,engineered ocular descriptors
+B3,TCN,complete,Session A fixed subject-disjoint test,0.0740740741,0.0610786225,raw aligned ocular sequences
+B4,BiLSTM,complete,Session A fixed subject-disjoint test,0.0740740741,0.0638176638,raw aligned ocular sequences
+B5,ResNet-18 temporal pooling,complete,Session A fixed subject-disjoint test,0.1111111111,0.1019480519,grayscale adapted and late layers fine-tuned
+B6,CNN-LSTM,complete,Session A fixed subject-disjoint test,0.1666666667,0.1387125220,ResNet-18 frame encoder plus LSTM
+B7,Standardized temporal early fusion,complete,Session A fixed subject-disjoint test,0.1296296296,0.1252590003,separate temporal encoders and embedding concatenation
+B8,Gated multimodal fusion,complete,Session A fixed subject-disjoint test,0.2222222222,0.1801150919,adaptive group fusion
+B9,Modality-token Transformer,complete,Session A five-fold subject-grouped CV,0.2552552553,0.2416199977,semantic modality tokens
+B10,OOF ExtraTrees-augmented MLP,complete,Session A five-fold subject-grouped CV,0.2792792793,0.2621330488,leakage-safe teacher probabilities as neural input
+B11,Subject-adversarial fusion,complete,Session A five-fold subject-grouped CV,0.2552552553,0.2378516404,gradient reversal subject classifier
+B12,Subject-conditioned SIMOF-Net,complete,Session B five-fold held-out-subject CV five-seed mean,0.2687258687,0.2635045135,unlabeled same-subject Session A ocular prototype
+B12-control,Session B descriptor MLP,complete,Session B five-fold held-out-subject CV five-seed mean,0.2339768340,0.2228801916,matched control for B12

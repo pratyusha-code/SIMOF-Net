@@ -1,0 +1,3 @@
+data_root: /path/to/work_dir/egoemotion_table8_9/raw_data/egoEMOTION
+cache_root: /path/to/work_dir/cvip_eye_tracking_mlp_cache
+results_root: /path/to/work_dir/cvip_eye_tracking_mlp_results

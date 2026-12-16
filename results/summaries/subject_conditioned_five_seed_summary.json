@@ -1,0 +1,25 @@
+{
+  "method": "Subject-conditioned SIMOF-Net",
+  "protocol": "Session-B 5-fold held-out-subject evaluation using unlabeled Session-A subject prototypes",
+  "seeds": [7, 21, 42, 84, 123],
+  "baseline_mean": {
+    "accuracy": 0.23397683397683394,
+    "macro_f1": 0.22288019164609746
+  },
+  "baseline_sample_std": {
+    "accuracy": 0.018637094032659722,
+    "macro_f1": 0.024440173238140402
+  },
+  "subject_conditioned_mean": {
+    "accuracy": 0.26872586872586873,
+    "macro_f1": 0.2635045134552797
+  },
+  "subject_conditioned_sample_std": {
+    "accuracy": 0.01112344424006791,
+    "macro_f1": 0.009389626304041446
+  },
+  "improvement_percentage_points": {
+    "accuracy": 3.474903474903479,
+    "macro_f1": 4.062432180918224
+  }
+}

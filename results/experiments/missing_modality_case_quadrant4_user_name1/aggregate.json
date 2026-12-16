@@ -1,0 +1,44 @@
+[
+  {
+    "condition": "all",
+    "accuracy_mean": 0.3275166002656042,
+    "accuracy_std": 0.012754328790620424,
+    "macro_f1_mean": 0.28585660814728564,
+    "macro_f1_std": 0.00962863453544051
+  },
+  {
+    "condition": "without_cardiac",
+    "accuracy_mean": 0.2956706507304117,
+    "accuracy_std": 0.011847185185585977,
+    "macro_f1_mean": 0.2592512232637479,
+    "macro_f1_std": 0.011383001255397917
+  },
+  {
+    "condition": "without_electrodermal",
+    "accuracy_mean": 0.3236918990703851,
+    "accuracy_std": 0.011434332356772534,
+    "macro_f1_mean": 0.28133543307230535,
+    "macro_f1_std": 0.009069351104899983
+  },
+  {
+    "condition": "without_respiratory",
+    "accuracy_mean": 0.3359096945551129,
+    "accuracy_std": 0.01935852341925364,
+    "macro_f1_mean": 0.2942919944967466,
+    "macro_f1_std": 0.010886329928841722
+  },
+  {
+    "condition": "without_thermal",
+    "accuracy_mean": 0.3205046480743691,
+    "accuracy_std": 0.023907628523886032,
+    "macro_f1_mean": 0.28501898978495016,
+    "macro_f1_std": 0.015342727396030086
+  },
+  {
+    "condition": "without_facial_emg",
+    "accuracy_mean": 0.2875962815405046,
+    "accuracy_std": 0.01522354959986228,
+    "macro_f1_mean": 0.25152754635527036,
+    "macro_f1_std": 0.011778641978926205
+  }
+]

@@ -1,0 +1,30 @@
+[
+  {
+    "condition": "all",
+    "accuracy_mean": 0.39419363213976044,
+    "accuracy_std": 0.013311234475344555,
+    "macro_f1_mean": 0.36768840157307076,
+    "macro_f1_std": 0.01695081066730773
+  },
+  {
+    "condition": "without_physiology",
+    "accuracy_mean": 0.41277503396953447,
+    "accuracy_std": 0.015707435158182383,
+    "macro_f1_mean": 0.38830447204716695,
+    "macro_f1_std": 0.0170625440210407
+  },
+  {
+    "condition": "without_ocular",
+    "accuracy_mean": 0.3074205171513108,
+    "accuracy_std": 0.017963057747124242,
+    "macro_f1_mean": 0.27557657038952244,
+    "macro_f1_std": 0.010935778645580409
+  },
+  {
+    "condition": "without_head",
+    "accuracy_mean": 0.3854906607286348,
+    "accuracy_std": 0.011888226366682002,
+    "macro_f1_mean": 0.35690462957789715,
+    "macro_f1_std": 0.017467350668061876
+  }
+]

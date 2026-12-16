@@ -1,0 +1,50 @@
+experiments:
+  # Phase 1: individual eye-tracking representations
+  et_pupils:
+    modalities: [pupils]
+  et_intensity:
+    modalities: [intensity]
+  et_fisherfaces:
+    modalities: [fisherfaces]
+  et_gaze:
+    modalities: [gaze]
+  et_microexp:
+    modalities: [lbptop]
+
+  # Phase 2: grouped eye tracking
+  et_gaze_pupils:
+    modalities: [gaze, pupils]
+  et_appearance:
+    modalities: [intensity, fisherfaces, lbptop]
+  et_all:
+    modalities: [pupils, intensity, fisherfaces, gaze, lbptop]
+
+  # Phase 3: individual physiology
+  phys_ecg:
+    modalities: [ecg]
+  phys_eda:
+    modalities: [eda]
+  phys_rsp:
+    modalities: [rr]
+
+  # Phase 4: grouped physiology
+  phys_ecg_eda:
+    modalities: [ecg, eda]
+  phys_ecg_rsp:
+    modalities: [ecg, rr]
+  phys_eda_rsp:
+    modalities: [eda, rr]
+  phys_all:
+    modalities: [ecg, eda, rr]
+
+  # Phase 5: ET + grouped physiology
+  fusion_gazepupil_ecgeda:
+    modalities: [gaze, pupils, ecg, eda]
+  fusion_gazepupil_ecgrsp:
+    modalities: [gaze, pupils, ecg, rr]
+  fusion_gazepupil_edarsp:
+    modalities: [gaze, pupils, eda, rr]
+  fusion_gazepupil_physall:
+    modalities: [gaze, pupils, ecg, eda, rr]
+  fusion_etall_physall:
+    modalities: [pupils, intensity, fisherfaces, gaze, lbptop, ecg, eda, rr]
