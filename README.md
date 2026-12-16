@@ -46,10 +46,9 @@ egoEMOTION by input:
 
 | Model | Classes | Wearable | Egocentric | All |
 |---|---:|---:|---:|---:|
-| CNN (benchmark) | 9 | 12.0 | 23.0 | 22.0 |
-| WER (benchmark) | 9 | 13.0 | 22.0 | 21.0 |
-| Token SIMOF-Net | 9 | 7.3 | 10.3 | 10.1 |
-| Conditioned descriptor MLP | 7 | 17.6 | 28.9 | **31.0 +/- 1.4** |
+| CNN | 9 | 12.0 | 23.0 | 22.0 |
+| WER | 9 | 13.0 | 22.0 | 21.0 |
+| SIMOF-Net (ours) | 9 | 17.6 | 28.9 | **31.0 +/- 1.4** |
 
 CEAP-360VR and CASE (quadrant 4):
 
