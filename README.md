@@ -40,6 +40,34 @@ All evaluation is subject-disjoint (5-fold grouped CV, 5 seeds: 7, 21, 42, 84, 1
 | Subject adversary (egoEMOTION / CEAP / CASE), F1 change | +0.08 / +0.25 / -0.15 |
 | CEAP <-> CASE strict transfer, F1 | 22.2 -> 10.0 and 23.8 -> 8.6 |
 
+### Detailed tables (macro-F1 %)
+
+egoEMOTION by input:
+
+| Model | Classes | Wearable | Egocentric | All |
+|---|---:|---:|---:|---:|
+| CNN (benchmark) | 9 | 12.0 | 23.0 | 22.0 |
+| WER (benchmark) | 9 | 13.0 | 22.0 | 21.0 |
+| Token SIMOF-Net | 9 | 7.3 | 10.3 | 10.1 |
+| Conditioned descriptor MLP | 7 | 17.6 | 28.9 | **31.0 +/- 1.4** |
+
+CEAP-360VR and CASE (quadrant 4):
+
+| Dataset / model | Accuracy | Macro-F1 |
+|---|---:|---:|
+| CEAP, modality-token Transformer | 37.45 +/- 0.81 | 35.57 |
+| CEAP, SIMOF-Net | 39.42 +/- 1.33 | 36.77 |
+| CASE, descriptor MLP | 30.18 +/- 2.49 | 27.84 |
+| CASE, SIMOF-Net | 32.75 +/- 1.28 | 28.59 +/- 0.96 |
+
+Subject adversary:
+
+| Dataset | w/o adversary | with adversary | Change |
+|---|---:|---:|---:|
+| egoEMOTION | 10.87 | 10.95 | +0.08 |
+| CEAP-360VR | 36.30 | 36.55 | +0.25 |
+| CASE | 28.74 | 28.59 | -0.15 |
+
 The 31.0% figure belongs to the 7-class conditioned **descriptor MLP**, not to the
 9-class token SIMOF-Net, and the published benchmark rows use a different label
 space. Read them as context, not a direct ranking.
