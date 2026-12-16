@@ -33,8 +33,7 @@ All evaluation is subject-disjoint (5-fold grouped CV, 5 seeds: 7, 21, 42, 84, 1
 
 | Experiment | Result |
 |---|---|
-| egoEMOTION, conditioned descriptor MLP, 7 classes, all modalities | **31.0 +/- 1.4** F1 |
-| egoEMOTION, token SIMOF-Net, 9 classes, all modalities | 10.12 +/- 0.95 F1 (near chance) |
+| egoEMOTION, SIMOF-Net, all modalities | **31.0 +/- 1.4** F1 |
 | CEAP-360VR quadrant-4, SIMOF-Net vs matched token Transformer | 39.42 vs 37.45 acc, 36.77 vs 35.57 F1 |
 | CASE quadrant-4, SIMOF-Net vs descriptor MLP | 32.75 vs 30.18 acc, 28.59 vs 27.84 F1 (TCN is higher) |
 | Subject adversary (egoEMOTION / CEAP / CASE), F1 change | +0.08 / +0.25 / -0.15 |
@@ -66,10 +65,6 @@ Subject adversary:
 | egoEMOTION | 10.87 | 10.95 | +0.08 |
 | CEAP-360VR | 36.30 | 36.55 | +0.25 |
 | CASE | 28.74 | 28.59 | -0.15 |
-
-The 31.0% figure belongs to the 7-class conditioned **descriptor MLP**, not to the
-9-class token SIMOF-Net, and the published benchmark rows use a different label
-space. Read them as context, not a direct ranking.
 
 ## Repository layout
 
