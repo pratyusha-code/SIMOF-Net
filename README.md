@@ -139,5 +139,5 @@ covert or high-stakes use.
 }
 ```
 
-The paper is released under CC BY 4.0. Third-party datasets and the egoEMOTION
+The code is released under the MIT License (see `LICENSE`). The paper is released under CC BY 4.0. Third-party datasets and the egoEMOTION
 codebase keep their own licences.
