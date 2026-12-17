@@ -69,6 +69,7 @@ Subject adversary:
 ## Repository layout
 
 ```text
+poster/                  ICVGIP 2026 poster (PDF); poster/source/ regenerates it
 scripts/                 SIMOF-Net training / evaluation / plotting scripts (egoEMOTION, CEAP, CASE)
   train_simof_net.py                      core SIMOF-Net training with ablations
   train_egoemotion_simof_groupcv.py       egoEMOTION 9-class grouped CV
